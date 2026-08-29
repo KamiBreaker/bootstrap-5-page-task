@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ApexDigital Portfolio - Explore our award-winning web applications, design systems, and cloud projects built for top global brands.">
+  <title>Portfolio & Projects | ApexDigital Agency</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html" id="nav-brand">
+          <i class="bi bi-cpu-fill text-info me-2 fs-3"></i>
+          <span>Apex<span class="text-info">Digital</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html" id="nav-home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html" id="nav-about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html" id="nav-services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="portfolio.html" id="nav-portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="nav-more">
+                Company
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="about.html#team"><i class="bi bi-people me-2 text-info"></i>Our Team</a></li>
+                <li><a class="dropdown-item" href="services.html#pricing"><i class="bi bi-tag me-2 text-info"></i>Pricing Plans</a></li>
+                <li><a class="dropdown-item" href="services.html#faq"><i class="bi bi-question-circle me-2 text-info"></i>FAQ</a></li>
+                <li><hr class="dropdown-divider border-secondary"></li>
+                <li><a class="dropdown-item" href="contact.html"><i class="bi bi-headset me-2 text-info"></i>Support Hub</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html" id="nav-contact">Contact</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-2">
+            <a href="contact.html" class="btn btn-gradient btn-sm px-4">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-2">
+            <li class="breadcrumb-item"><a href="index.html" class="text-info text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-light text-opacity-75" aria-current="page">Portfolio</li>
+          </ol>
+        </nav>
+        <h1 class="display-5 fw-bold text-white mb-2">Featured Work & Case Studies</h1>
+        <p class="lead text-light text-opacity-75 max-w-600 mx-auto">
+          A showcase of innovative digital platforms, web applications, and UI/UX systems we've crafted.
+        </p>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery & Filter -->
+    <section class="py-5">
+      <div class="container py-4">
+        <!-- Filter Controls -->
+        <div class="d-flex justify-content-center flex-wrap gap-2 mb-5 portfolio-filter">
+          <button class="btn btn-primary active" data-filter="all">All Projects</button>
+          <button class="btn btn-outline-secondary" data-filter="web">Web Apps</button>
+          <button class="btn btn-outline-secondary" data-filter="uiux">UI/UX Design</button>
+          <button class="btn btn-outline-secondary" data-filter="cloud">Cloud & DevOps</button>
+          <button class="btn btn-outline-secondary" data-filter="mobile">Mobile & IoT</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="row g-4" id="portfolioGrid">
+          <!-- Project 1 (Web) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-primary">Web Development</span>
+                <i class="bi bi-laptop fs-4 text-info"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">NovaPay Banking Platform</h5>
+                <p class="card-text text-muted small mb-3">
+                  Next-generation digital banking web interface with biometric login simulation, live balances, and micro-transaction charts.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">Bootstrap 5</span>
+                  <span class="badge bg-light text-dark border me-1">JavaScript</span>
+                  <span class="badge bg-light text-dark border">Chart.js</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 (UI/UX) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="uiux">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-info text-dark">UI/UX Design</span>
+                <i class="bi bi-palette fs-4 text-info"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">Aurora Health Design System</h5>
+                <p class="card-text text-muted small mb-3">
+                  Comprehensive patient-provider telemedicine design system with over 200 accessible components conforming to WCAG 2.1 AAA.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">Figma</span>
+                  <span class="badge bg-light text-dark border me-1">Design System</span>
+                  <span class="badge bg-light text-dark border">WCAG AAA</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 (Cloud) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="cloud">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-warning text-dark">Cloud DevOps</span>
+                <i class="bi bi-cloud-arrow-up-fill fs-4 text-warning"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">Veloce Cloud Pipeline</h5>
+                <p class="card-text text-muted small mb-3">
+                  Zero-downtime multi-region Kubernetes cluster deployment with automated canary releases and Prometheus monitoring.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">Kubernetes</span>
+                  <span class="badge bg-light text-dark border me-1">Docker</span>
+                  <span class="badge bg-light text-dark border">AWS ECS</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 (Web) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-primary">Web Development</span>
+                <i class="bi bi-bag-check-fill fs-4 text-info"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">UrbanAura E-Commerce Hub</h5>
+                <p class="card-text text-muted small mb-3">
+                  High-converting modern retail portal with real-time inventory management, dynamic filtering, and instant checkout flow.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">HTML5</span>
+                  <span class="badge bg-light text-dark border me-1">Bootstrap 5</span>
+                  <span class="badge bg-light text-dark border">Stripe API</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 (Mobile) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="mobile">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-success">Mobile & PWA</span>
+                <i class="bi bi-phone-fill fs-4 text-success"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">PulseFit Smart Tracker</h5>
+                <p class="card-text text-muted small mb-3">
+                  Cross-platform Progressive Web App (PWA) syncing with wearable devices for live biometric metrics and workout coaching.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">PWA</span>
+                  <span class="badge bg-light text-dark border me-1">Web Bluetooth</span>
+                  <span class="badge bg-light text-dark border">Service Workers</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 (UI/UX) -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="uiux">
+            <div class="card feature-card h-100 shadow-sm">
+              <div class="p-4 bg-dark text-white rounded-top d-flex align-items-center justify-content-between">
+                <span class="badge bg-info text-dark">UI/UX Design</span>
+                <i class="bi bi-columns-gap fs-4 text-info"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h5 class="card-title fw-bold">Synapse AI Workspace</h5>
+                <p class="card-text text-muted small mb-3">
+                  Dark-mode generative AI dashboard designed for productivity workflows with customizable modular dockable widgets.
+                </p>
+                <div class="mb-4">
+                  <span class="badge bg-light text-dark border me-1">UI/UX</span>
+                  <span class="badge bg-light text-dark border me-1">Dark Mode</span>
+                  <span class="badge bg-light text-dark border">Bootstrap 5</span>
+                </div>
+                <div class="mt-auto">
+                  <button class="btn btn-outline-primary btn-sm w-100 fw-semibold" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                    View Case Study <i class="bi bi-eye ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals for Project Previews -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-4 border-0 shadow">
+          <div class="modal-header bg-dark text-white border-0">
+            <h5 class="modal-title fw-bold" id="projectModal1Label"><i class="bi bi-laptop text-info me-2"></i>NovaPay Platform Case Study</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <h6 class="fw-bold text-primary">Challenge & Solution</h6>
+            <p class="text-muted small">
+              NovaPay required a sub-500ms transaction dashboard adhering to strict financial compliance standards. We constructed a modular HTML5 and Bootstrap 5 architecture with asynchronous state management.
+            </p>
+            <div class="row g-3 my-2 text-center">
+              <div class="col-4">
+                <div class="p-3 bg-light rounded-3">
+                  <h4 class="fw-bold text-success mb-0">+310%</h4>
+                  <small class="text-muted">User Retention</small>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 bg-light rounded-3">
+                  <h4 class="fw-bold text-primary mb-0">0.3s</h4>
+                  <small class="text-muted">Avg Load Speed</small>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 bg-light rounded-3">
+                  <h4 class="fw-bold text-info mb-0">100%</h4>
+                  <small class="text-muted">Security Pass</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer border-0">
+            <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+            <a href="contact.html" class="btn btn-primary rounded-pill">Start a Similar Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-4 border-0 shadow">
+          <div class="modal-header bg-dark text-white border-0">
+            <h5 class="modal-title fw-bold" id="projectModal2Label"><i class="bi bi-palette text-info me-2"></i>Aurora Health Design System</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <h6 class="fw-bold text-info">Design Precision & Usability</h6>
+            <p class="text-muted small">
+              Created an inclusive design system for elderly and disabled patients, incorporating high contrast tokens, scalable typography scales, and keyboard-first accessibility.
+            </p>
+            <div class="alert alert-info border-0 rounded-3 small">
+              <i class="bi bi-info-circle me-2"></i><strong>Outcome:</strong> Decreased appointment booking errors by 78% within 30 days of launch.
+            </div>
+          </div>
+          <div class="modal-footer border-0">
+            <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+            <a href="contact.html" class="btn btn-primary rounded-pill">Request UI/UX Proposal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-4 border-0 shadow">
+          <div class="modal-header bg-dark text-white border-0">
+            <h5 class="modal-title fw-bold" id="projectModal3Label"><i class="bi bi-cloud-check text-warning me-2"></i>Veloce Infrastructure Architecture</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <h6 class="fw-bold text-warning">Infrastructure Modernization</h6>
+            <p class="text-muted small">
+              Migrated legacy monolithic infrastructure to microservices on AWS EKS with Infrastructure as Code (Terraform), achieving 99.999% uptime SLA.
+            </p>
+          </div>
+          <div class="modal-footer border-0">
+            <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+            <a href="contact.html" class="btn btn-primary rounded-pill">Discuss Cloud Architecture</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Semantic Footer -->
+  <footer class="footer-custom pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-flex align-items-center text-white text-decoration-none mb-3" href="index.html">
+            <i class="bi bi-cpu-fill text-info me-2 fs-4"></i>
+            <span class="fw-bold fs-4">Apex<span class="text-info">Digital</span></span>
+          </a>
+          <p class="text-light text-opacity-50 small pe-lg-4">
+            ApexDigital is a modern digital agency specializing in high-performance web systems, responsive design, and digital innovation.
+          </p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="social-btn" aria-label="Github"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Discord"><i class="bi bi-discord"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="text-white fw-bold mb-3">Quick Navigation</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="index.html">Home</a></li>
+            <li class="mb-2"><a href="about.html">About Us</a></li>
+            <li class="mb-2"><a href="services.html">Services</a></li>
+            <li class="mb-2"><a href="portfolio.html">Portfolio</a></li>
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="text-white fw-bold mb-3">Services</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="services.html">Web Development</a></li>
+            <li class="mb-2"><a href="services.html">UI/UX Design</a></li>
+            <li class="mb-2"><a href="services.html">Cloud DevOps</a></li>
+            <li class="mb-2"><a href="services.html">API Solutions</a></li>
+            <li class="mb-2"><a href="services.html">SEO Optimization</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h6 class="text-white fw-bold mb-3">Stay Updated</h6>
+          <p class="text-light text-opacity-50 small">Subscribe to our newsletter for the latest tech insights and product updates.</p>
+          <form class="newsletter-form">
+            <div class="input-group mb-3">
+              <input type="email" class="form-control bg-dark border-secondary text-white" placeholder="Enter your email" required aria-label="Email Address">
+              <button class="btn btn-primary" type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center small text-light text-opacity-50">
+        <p class="mb-2 mb-md-0">&copy; 2026 ApexDigital. All rights reserved. Built with HTML5 & Bootstrap 5.</p>
+        <div class="d-flex gap-3">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
